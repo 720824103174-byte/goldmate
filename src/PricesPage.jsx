@@ -28,7 +28,7 @@ function ArrowUpRight() {
   return <span aria-hidden="true" className="arrow-up-right">↗</span>;
 }
 
-function PricesPage({ BrandMark }) {
+function PricesPage() {
   const [market, setMarket] = useState(null);
   const [purity, setPurity] = useState("22K");
   const [query, setQuery] = useState("");
